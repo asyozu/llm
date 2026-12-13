@@ -1,0 +1,6 @@
+llm is a clean, machine-specific rewrite inspired by the ideas in:
+https://github.com/justADeni/intel-npu-llm
+
+The upstream project is distributed under the MIT License. This repository
+does not bundle model weights, Intel drivers, a Python runtime, or upstream
+source files.
